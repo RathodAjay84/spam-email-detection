@@ -61,10 +61,10 @@ py -3.11 -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-1. Download `enron_spam_data.csv` from the dataset page into `data/raw/`.
-2. Run all cells in `notebooks/01_spam_detection_eda.ipynb`. This trains the model and saves `models/spam_model.joblib` (grid search takes several minutes).
-3. Start the app: `streamlit run app.py`
-4. Run tests: `python -m pytest -v`
+The trained `models/spam_model.joblib` is included in the repository so the app can load it on Streamlit Community Cloud. To retrain it, download `enron_spam_data.csv` from the dataset page into `data/raw/`, then run all cells in `notebooks/01_spam_detection_eda.ipynb` (grid search takes several minutes).
+
+1. Start the app: `streamlit run app.py`
+2. Run tests: `python -m pytest -v`
 
 ## Project structure
 
